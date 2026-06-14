@@ -1,0 +1,14 @@
+Partiendo que la petición pos que se le hizo al servidor fue la siguiente
+
+{
+  "nombre": "sebatian Leonardo malagon",
+  "mensaje": "Este es una prueba de peticion posst usando insomnia"
+}
+
+Se obtuvo el siguiente mensaje de respuesta:
+
+{
+	"estado": "Datos recibidos",
+	"nombre": "sebatian Leonardo malagon",
+	"mensaje": "Este es una prueba de peticion posst usando insomnia"
+} 

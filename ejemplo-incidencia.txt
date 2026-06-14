@@ -1,0 +1,4 @@
+{
+  "tipo": "Falta de centro de resiclaje",
+  "descripcion": "la comunidad del barrio la union en el pueblo de tamagandapio expone que no cuenta con un lugar idonio o centro en el cual puedan dejar el resiclaje de la basura de su hogar."
+}
